@@ -21,7 +21,7 @@ Typed tools, real tests, CI and a Patchbowl catalog entry, ready to go.
 - **Tests that use a real client.** In-process tests through the SDK `Client`, plus one test that spawns the built server over stdio, exactly like Claude or Cursor would.
 - **CI on Node 20, 22 and 24.** Typecheck, build and test on every push and PR.
 - **Works in every MCP client.** Claude Code, Claude Desktop, Cursor, Cline, Windsurf, Zed and anything else that speaks stdio MCP.
-- **Patchbowl ready.** `patchbowl.yaml` is your catalog entry, so your server can be one click to install in [Patchbowl](https://github.com/patchbowl/patchbowl).
+- **Patchbowl ready.** `patchbowl.yaml` is your catalog entry, so your server can be one click to install in [Patchbowl](https://github.com/PatchBowl/patchbowl-mcp).
 - **Agent friendly.** `AGENTS.md` (and `CLAUDE.md`) tell AI coding agents how this repo works, so they add tools the right way.
 
 ## Create your server
@@ -121,7 +121,7 @@ claude mcp add my-mcp-server -- node /absolute/path/to/my-mcp-server/dist/index.
 | Cline | MCP Servers panel → Configure (`cline_mcp_settings.json`) |
 | Windsurf | `~/.codeium/windsurf/mcp_config.json` |
 
-Or skip the config files entirely: add your server to [Patchbowl](https://github.com/patchbowl/patchbowl) and it writes all of them for you.
+Or skip the config files entirely: add your server to [Patchbowl](https://github.com/PatchBowl/patchbowl-mcp) and it writes all of them for you.
 
 ## Publish
 
@@ -134,7 +134,7 @@ Once it is on npm, anyone can run it with `npx -y <your-package>`, and you can u
 
 ### Add it to the Patchbowl catalog
 
-Copy `patchbowl.yaml` to `catalog/<id>.yaml` in [patchbowl/patchbowl](https://github.com/patchbowl/patchbowl) and open a PR. See the [catalog guide](https://github.com/patchbowl/patchbowl/blob/main/catalog/README.md) for the schema.
+Copy `patchbowl.yaml` to `catalog/<id>.yaml` in [PatchBowl/patchbowl-mcp](https://github.com/PatchBowl/patchbowl-mcp) and open a PR, or file the [Add an MCP server](https://github.com/PatchBowl/patchbowl-mcp/issues/new?template=add-server.yml) issue form. See the [catalog guide](https://github.com/PatchBowl/patchbowl-mcp/blob/main/catalog/README.md) for the schema.
 
 ## Project layout
 
@@ -154,16 +154,16 @@ AGENTS.md            guide for AI coding agents
 
 ## Standards
 
-Every PatchBowl connector meets the [Connector Standards](https://github.com/PatchBowl/.github/blob/main/CONNECTOR_STANDARDS.md): how to handle secrets, set tool annotations, treat untrusted content, manage dependencies and test. Read them before you publish, and use the checklist at the end when you ask for a catalog `verified: true` badge.
+Every PatchBowl connector meets the [Connector Standards](https://github.com/PatchBowl/patchbowl-mcp/blob/main/CONNECTOR_STANDARDS.md): how to handle secrets, set tool annotations, treat untrusted content, manage dependencies and test. Read them before you publish, and use the checklist at the end when you ask for a catalog `verified: true` badge.
 
-Contributing, security reporting and conduct follow the [PatchBowl community files](https://github.com/PatchBowl/.github).
+Contributing, security reporting and conduct follow Patchbowl for MCP's [contributing guide](https://github.com/PatchBowl/patchbowl-mcp/blob/main/CONTRIBUTING.md), [security policy](https://github.com/PatchBowl/patchbowl-mcp/blob/main/SECURITY.md) and [code of conduct](https://github.com/PatchBowl/patchbowl-mcp/blob/main/CODE_OF_CONDUCT.md).
 
 ## Learn more
 
-- [Connector Standards](https://github.com/PatchBowl/.github/blob/main/CONNECTOR_STANDARDS.md)
+- [Connector Standards](https://github.com/PatchBowl/patchbowl-mcp/blob/main/CONNECTOR_STANDARDS.md)
 - [MCP TypeScript SDK docs (v2)](https://ts.sdk.modelcontextprotocol.io/v2/)
 - [MCP specification](https://modelcontextprotocol.io)
-- [Patchbowl](https://github.com/patchbowl/patchbowl)
+- [Patchbowl](https://github.com/PatchBowl/patchbowl-mcp)
 
 ## License
 

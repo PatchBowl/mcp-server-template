@@ -1,7 +1,8 @@
 # Your server's entry for the Patchbowl catalog.
 # When your server is published, copy this file to
-# catalog/<id>.yaml in https://github.com/patchbowl/patchbowl and open a PR.
-# Full schema: https://github.com/patchbowl/patchbowl/blob/main/catalog/README.md
+# catalog/<id>.yaml in https://github.com/PatchBowl/patchbowl-mcp and open a PR,
+# or file the "Add an MCP server" issue form there.
+# Full schema: https://github.com/PatchBowl/patchbowl-mcp/blob/main/catalog/README.md
 
 id: mcp-server-template
 name: MCP Server Template
