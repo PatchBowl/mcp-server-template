@@ -15,7 +15,7 @@ This repo is a TypeScript MCP server built on the v2 MCP TypeScript SDK
 ## Rules
 
 These are the most common points from the PatchBowl Connector Standards
-(https://github.com/PatchBowl/patchbowl-mcp/blob/main/CONNECTOR_STANDARDS.md). Follow the full document too.
+(https://github.com/PatchBowl/mcpos/blob/main/CONNECTOR_STANDARDS.md). Follow the full document too.
 
 - Never write to stdout (`console.log`, `process.stdout.write`). stdout carries the MCP protocol. Log with `console.error`.
 - Use `server.registerTool(name, config, handler)` with a Zod object as `inputSchema`. Put a `.describe()` on every field: it is the only documentation the model sees.
