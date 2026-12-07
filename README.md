@@ -156,7 +156,7 @@ AGENTS.md            guide for AI coding agents
 
 Every PatchBowl connector meets the [Connector Standards](https://github.com/PatchBowl/patchbowl-mcp/blob/main/CONNECTOR_STANDARDS.md): how to handle secrets, set tool annotations, treat untrusted content, manage dependencies and test. Read them before you publish, and use the checklist at the end when you ask for a catalog `verified: true` badge.
 
-Contributing, security reporting and conduct follow Patchbowl for MCP's [contributing guide](https://github.com/PatchBowl/patchbowl-mcp/blob/main/CONTRIBUTING.md), [security policy](https://github.com/PatchBowl/patchbowl-mcp/blob/main/SECURITY.md) and [code of conduct](https://github.com/PatchBowl/patchbowl-mcp/blob/main/CODE_OF_CONDUCT.md).
+Contributing, security reporting and conduct follow mcpOS's [contributing guide](https://github.com/PatchBowl/patchbowl-mcp/blob/main/CONTRIBUTING.md), [security policy](https://github.com/PatchBowl/patchbowl-mcp/blob/main/SECURITY.md) and [code of conduct](https://github.com/PatchBowl/patchbowl-mcp/blob/main/CODE_OF_CONDUCT.md).
 
 ## Learn more
 
